@@ -8,7 +8,7 @@ Deliver Ideas. Made with love in the Milky Way.
 
 We work with you to transform ideas into measurable goals that you can track and grow with over time.
 
-[Website](https://alter.red) · [Projects](https://alter.red/projects) · [Instagram @alter.red.studio](https://www.instagram.com/alter.red.studio/) · [X @alterredstudio](https://x.com/alterredstudio)
+[Website](https://alter.red) · [Projects](https://alter.red/projects) · [Instagram @alterredstudio](https://www.instagram.com/alterredstudio/) · [X @alterredstudio](https://x.com/alterredstudio)
 
 ## Current project
 
